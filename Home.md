@@ -9,4 +9,4 @@ There are multiple options to implement a shuffle service storing data on remote
 
 2. Async Shuffle File Upload: shuffle clients write shuffle records to local disk first, then upload/merge shuffle files to remote storage asynchronously.
 
-This project focuses on the first option to illustrate how to design and implement a streaming based remote shuffle service.
+This project focuses on the first option to illustrate how to design and implement a streaming based remote shuffle service. See this [High Level Design Doc](https://docs.google.com/document/d/1thTeID___Dh4Ax4Ep0QJpXn2qsaIm2nxZMbqRix0J-k/) for a quick overview.
